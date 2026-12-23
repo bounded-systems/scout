@@ -12,7 +12,7 @@ since changed.
 ## Install
 
 ```sh
-npm install @bounded-systems/scout @bounded-systems/cas @bounded-systems/anchored-chain @bounded-systems/anchored-chain-sqlite
+bunx jsr add @bounded-systems/scout @bounded-systems/cas @bounded-systems/anchored-chain @bounded-systems/anchored-chain-sqlite
 ```
 
 > Pulls in `@bounded-systems/anchored-chain-sqlite`, which is **Bun-only**, so
