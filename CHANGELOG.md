@@ -1,5 +1,12 @@
 # @bounded-systems/scout
 
+## 0.1.2
+
+### Patch Changes
+
+- 2666696: Document the full public API. Export the `SlsaResourceDescriptor` type and re-export the `@bounded-systems/anchored-chain` types that scout's signatures use: `Derivation`, `DerivationStore`, `Digest` and `InTotoSubject`.
+- 227d20f: Pin `@bounded-systems/anchored-chain` and `@bounded-systems/anchored-chain-sqlite` to `^0.2.1` and `@bounded-systems/cas` to `^0.1.2`.
+
 ## 0.1.1
 
 ### Patch Changes
